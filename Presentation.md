@@ -1,0 +1,5 @@
+In the presentation stage of this program there should be possibilities to export reports about calculated loads, both physical and electrical, as well as patch sheets, cabling lists and 2d schematics for different parts of the rig.
+
+Live simulation and rendering of 3d images would also be a good thing to aim for. Even better if support can be implemented for VR equipment, preference should then be given to devices not encumbered by brand lock downs.
+
+Most of the things in this section does not necessarily have to be a separate part of the program, but may well be implemented as add-ons to the other parts. This should be part of the thinking around the programming of these features, such that if a part is developed as a separate thing, one should take care not blocking it's implementation in another part of the program, should that be deemed a good solution.
