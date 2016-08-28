@@ -1,5 +1,3 @@
-#Code Standards#
-
 ##Comments##
 All public members and all classes must be prefixed with a triple backslash comment describing the purpose of said member. Beyond that code should be commented where there isn't immediately clear from the code what it does, or why it is written in a certain way.
 
